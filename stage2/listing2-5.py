@@ -3,7 +3,7 @@ import asyncio
 
 
 async def hello_world_message() -> str:
-    await asyncio.sleep(1)
+    await asyncio.sleep(10)
     return "Hello World!"
 
 

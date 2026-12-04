@@ -6,7 +6,7 @@ from util.delay_functions import delay
 
 
 async def main():
-    long_task = asyncio.create_task(delay(3))
+    long_task = asyncio.create_task(delay(10))
 
     second_elapsed = 0
 
@@ -15,7 +15,7 @@ async def main():
         await asyncio.sleep(1)
         second_elapsed = second_elapsed + 1
 
-        if second_elapsed == 1:
+        if second_elapsed == 5:
             long_task.cancel()
 
     try:
